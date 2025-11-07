@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Personal Data</title>
+</head>
+
+<body>
+
+    <form>
+        <fieldset style="background-color:gray ;">
+            <legend style="background-color: blue;">Personal Data </legend>
+
+
+            <br>
+            <br>
+
+            <fieldset style="background-color:fuchsia">
+                <legend style="background-color: green; height:100px ; align-content: center;"> YourName </legend>
+
+                <br>
+                <br>
+                <br>
+                <table>
+                    <tbody>
+
+                        <tr>
+                            <td><label for="FirstName">First Name </label></td>
+                            <td><strong>:</strong></td>
+                            <td> <input type="text" id="FirstName" name="userFirstName" placeholder="ex:ahmed"></td>
+                        </tr>
+                        <br>
+                        <tr>
+                            <td><label for="SecondName"> Second Name </label></td>
+                            <td><strong>:</strong></td>
+                            <td><input type="text" id="SecondName" name="userSecondName" placeholder="ex:bahnasy"></td>
+                        </tr>
+                        <br>
+                    </tbody>
+                </table>
+            </fieldset>
+            <br>
+            <br>
+            <br>
+            <table>
+                <tbody>
+                    <tr>
+                        <td><label for="phone"><b>your phone </b></label></td>
+                        <td><strong>:</strong></td>
+                        <td><input type="tel" id="phone" name="userPhone"></td>
+                    </tr>
+                    <br>
+                    <tr>
+                        <td><label for="emailperson"><b>Email </b></label></td>
+                        <td><strong>:</strong></td>
+                        <td><input type="email" id="person" name="userEmail"></td>
+                    </tr>
+                    <br>
+                    <tr>
+                        <td><label for="thepassword"><strong>Password </strong></label></td>
+                        <td><strong>:</strong></td>
+                        <td><input type="password" id="thepassword" name="userPassword"></td>
+                    </tr>
+                    <br>
+                    <tr>
+                        <td><label for="thre-password"><strong>Re-Password </strong></label></td>
+                        <td><strong>:</strong></td>
+                        <td><input type="password" id="thre-password" name="userRe-Password"></td>
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+            <br>
+            <br>
+            <br>
+            <br>
+
+            <input type="radio" id="gender" name="userGender" value="Male">
+            <label for="gender">Male</label>
+            <br>
+            <input type="radio" id="gender" name="userGender" value="Female">
+            <label for="gender">Female</label>
+            <br>
+            <br>
+            <br>
+            <input type="checkbox" id="career" name="userCareer" value="Student">
+            <label for="career">Student</label>
+            <br>
+            <input type="checkbox" id="career" name="userCareer" value="Graduated">
+            <label for="career">Graduated</label>
+            <br>
+            <br>
+            <label for="option">choose your option</label>
+            <select id="option" name="userOption">
+                <optgroup label="Group 1">
+                    <option value="Option 1.1">Option 1.1</option>
+                </optgroup>
+                <optgroup label="Group 2">
+                    <option value="Option 2.1">Option 2.1</option>
+                    <option value="Option 2.2">Option 2.2</option>
+                </optgroup>
+                <optgroup label="Group3" disabled>
+                    <option disabled>Option 3.1</option>
+                    <option disabled>Option 3.2</option>
+                    <option disabled>Option 3.3</option>
+                </optgroup>
+            </select>
+            <br>
+            <br>
+            <label for="thecollege">choose your college</label>
+            <input list="college" id="thecollege">
+            <datalist id="college">
+                <option value="AUC">
+                <option value="CU">
+                <option value="AU">
+                <option value="BUE">
+                <option value="GUC">
+                <option value="MUST">
+                <option value="NDU">
+                <option value="ZU">
+                <option value="FUE">
+            </datalist>
+            <br>
+            <br>
+            <input type="image" src="Submit-Button-PNG-Picture.png" alt="SUBMIT" width="100" height="40"
+                name="userSubmit">
+        </fieldset>
+    </form>
+</body>
+
+</html>
